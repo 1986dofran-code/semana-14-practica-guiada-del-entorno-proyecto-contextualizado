@@ -1,0 +1,15 @@
+Semana 14: Practica guiada en el entorno
+
+Tema evaluado: Desarrollo de proyecto sencillo contextualizado: planificacion, buenas practicas y documentacion.
+
+Descripcion:
+En esta actividad el estudiante abrira un proyecto base en Visual Studio Code, reconocera su estructura de carpetas, ejecutara comandos desde la terminal, explorara un archivo CSV, corregira errores intencionales en un script de Python, generara un reporte final y documentara el proceso en una bitacora tecnica.
+
+Entrega:
+PDF con capturas, registro de acciones, errores corregidos, reporte generado y reflexion final.
+
+Modalidad:
+Individual o parejas.
+
+Criterios tecnicos:
+Navega paneles y menus, ejecuta comandos y atajos, verifica resultados, ajusta procedimientos, organiza archivos y documenta buenas practicas.

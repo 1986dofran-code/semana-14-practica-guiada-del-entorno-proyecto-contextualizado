@@ -1,0 +1,13 @@
+REPORTE DE PRODUCCION RURAL
+===================================
+
+Total de registros analizados: 180
+
+Totales por producto:
+- leche: 1342.7
+- maiz: 7451.44
+- huevos: 3911.0
+- yuca: 6600.92
+
+Conclusion tecnica:
+El programa permite leer datos rurales, procesarlos y generar un reporte basico.

@@ -1,0 +1,3 @@
+# Este proyecto usa solo librerias incluidas en Python.
+# No es obligatorio instalar dependencias externas.
+# Este archivo se deja para practicar la estructura profesional de un proyecto.

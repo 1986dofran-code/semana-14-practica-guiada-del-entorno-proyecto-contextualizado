@@ -1,0 +1,181 @@
+fecha,finca,producto,cantidad,unidad,observacion
+2026-05-01,La Esperanza,leche,33.21,litros,lluvia leve
+2026-05-02,El Progreso,maiz,218.07,kilos,sin novedad
+2026-05-03,La Primavera,leche,28.08,litros,normal
+2026-05-04,La Esperanza,leche,15.43,litros,revisar registro
+2026-05-05,La Primavera,leche,27.08,litros,sin novedad
+2026-05-06,La Primavera,huevos,76,unidades,produccion baja
+2026-05-07,La Primavera,yuca,183.79,kilos,normal
+2026-05-08,El Progreso,huevos,107,unidades,produccion alta
+2026-05-09,El Progreso,maiz,269.95,kilos,produccion alta
+2026-05-10,La Esperanza,leche,20.92,litros,produccion alta
+2026-05-11,Santa Rosa,yuca,183.35,kilos,sin novedad
+2026-05-12,Los Guaduales,leche,41.09,litros,produccion baja
+2026-05-13,La Esperanza,yuca,187.59,kilos,revisar registro
+2026-05-14,Santa Rosa,maiz,210.57,kilos,normal
+2026-05-15,El Progreso,yuca,217.19,kilos,lluvia leve
+2026-05-16,La Esperanza,huevos,91,unidades,produccion baja
+2026-05-17,Santa Rosa,maiz,131.99,kilos,lluvia leve
+2026-05-18,Santa Rosa,leche,28.71,litros,lluvia leve
+2026-05-19,La Primavera,maiz,83.4,kilos,produccion baja
+2026-05-20,Santa Rosa,maiz,205.88,kilos,normal
+2026-05-21,El Progreso,leche,35.37,litros,produccion baja
+2026-05-22,Santa Rosa,leche,15.17,litros,revisar registro
+2026-05-23,Santa Rosa,maiz,199.03,kilos,produccion baja
+2026-05-24,Los Guaduales,maiz,107.25,kilos,lluvia leve
+2026-05-25,La Primavera,yuca,171.93,kilos,produccion baja
+2026-05-26,La Primavera,huevos,112,unidades,lluvia leve
+2026-05-27,El Progreso,huevos,43,unidades,normal
+2026-05-28,La Esperanza,maiz,192.45,kilos,sin novedad
+2026-05-29,Los Guaduales,leche,21.08,litros,revisar registro
+2026-05-30,Los Guaduales,yuca,214.5,kilos,normal
+2026-05-01,La Esperanza,yuca,176.03,kilos,produccion alta
+2026-05-02,La Esperanza,yuca,112.61,kilos,produccion baja
+2026-05-03,La Esperanza,yuca,214.66,kilos,lluvia leve
+2026-05-04,La Primavera,leche,37.6,litros,produccion alta
+2026-05-05,La Primavera,maiz,80.92,kilos,lluvia leve
+2026-05-06,La Primavera,leche,28.36,litros,produccion baja
+2026-05-07,La Esperanza,leche,39.59,litros,produccion alta
+2026-05-08,El Progreso,leche,16.19,litros,revisar registro
+2026-05-09,La Esperanza,leche,32.88,litros,normal
+2026-05-10,La Primavera,maiz,75.17,kilos,produccion baja
+2026-05-11,La Primavera,maiz,107.29,kilos,revisar registro
+2026-05-12,Los Guaduales,maiz,263.29,kilos,sin novedad
+2026-05-13,El Progreso,yuca,105.81,kilos,sin novedad
+2026-05-14,Santa Rosa,huevos,152,unidades,produccion baja
+2026-05-15,La Esperanza,maiz,97.8,kilos,produccion alta
+2026-05-16,La Esperanza,maiz,183.28,kilos,normal
+2026-05-17,La Esperanza,leche,15.78,litros,normal
+2026-05-18,Santa Rosa,leche,25.48,litros,produccion alta
+2026-05-19,Los Guaduales,maiz,171.72,kilos,sin novedad
+2026-05-20,La Primavera,huevos,82,unidades,produccion baja
+2026-05-21,Los Guaduales,maiz,67.17,kilos,sin novedad
+2026-05-22,Los Guaduales,yuca,110.48,kilos,produccion baja
+2026-05-23,La Esperanza,leche,10.06,litros,sin novedad
+2026-05-24,Santa Rosa,leche,16.45,litros,lluvia leve
+2026-05-25,La Primavera,huevos,55,unidades,produccion baja
+2026-05-26,El Progreso,yuca,117.9,kilos,normal
+2026-05-27,Los Guaduales,leche,9.72,litros,revisar registro
+2026-05-28,La Esperanza,leche,39.5,litros,lluvia leve
+2026-05-29,El Progreso,huevos,144,unidades,produccion baja
+2026-05-30,El Progreso,huevos,35,unidades,lluvia leve
+2026-05-01,Los Guaduales,leche,41.5,litros,produccion alta
+2026-05-02,Los Guaduales,yuca,110.37,kilos,sin novedad
+2026-05-03,La Primavera,huevos,59,unidades,lluvia leve
+2026-05-04,Santa Rosa,maiz,272.65,kilos,revisar registro
+2026-05-05,La Primavera,leche,33.43,litros,normal
+2026-05-06,La Esperanza,huevos,148,unidades,revisar registro
+2026-05-07,El Progreso,leche,40.67,litros,normal
+2026-05-08,El Progreso,leche,28.23,litros,sin novedad
+2026-05-09,El Progreso,huevos,50,unidades,revisar registro
+2026-05-10,El Progreso,leche,29.06,litros,produccion baja
+2026-05-11,La Primavera,yuca,207.59,kilos,lluvia leve
+2026-05-12,Santa Rosa,maiz,107.42,kilos,lluvia leve
+2026-05-13,Santa Rosa,huevos,100,unidades,normal
+2026-05-14,La Esperanza,huevos,179,unidades,revisar registro
+2026-05-15,La Esperanza,leche,26.28,litros,revisar registro
+2026-05-16,Santa Rosa,maiz,264.32,kilos,normal
+2026-05-17,El Progreso,yuca,84.15,kilos,produccion baja
+2026-05-18,La Primavera,yuca,146.22,kilos,sin novedad
+2026-05-19,La Primavera,leche,30.71,litros,revisar registro
+2026-05-20,Santa Rosa,leche,39.92,litros,lluvia leve
+2026-05-21,Santa Rosa,leche,38.25,litros,sin novedad
+2026-05-22,La Primavera,maiz,109.0,kilos,revisar registro
+2026-05-23,El Progreso,yuca,68.68,kilos,sin novedad
+2026-05-24,Santa Rosa,huevos,84,unidades,normal
+2026-05-25,La Esperanza,huevos,90,unidades,normal
+2026-05-26,La Esperanza,yuca,176.51,kilos,sin novedad
+2026-05-27,Santa Rosa,maiz,219.19,kilos,revisar registro
+2026-05-28,Los Guaduales,leche,11.8,litros,sin novedad
+2026-05-29,El Progreso,leche,36.38,litros,revisar registro
+2026-05-30,La Primavera,maiz,146.0,kilos,normal
+2026-05-01,Santa Rosa,yuca,200.81,kilos,normal
+2026-05-02,Santa Rosa,maiz,205.29,kilos,sin novedad
+2026-05-03,La Esperanza,yuca,178.22,kilos,produccion baja
+2026-05-04,La Primavera,maiz,262.55,kilos,lluvia leve
+2026-05-05,El Progreso,maiz,252.13,kilos,normal
+2026-05-06,El Progreso,yuca,178.65,kilos,produccion baja
+2026-05-07,El Progreso,yuca,60.25,kilos,sin novedad
+2026-05-08,La Esperanza,huevos,29,unidades,produccion baja
+2026-05-09,El Progreso,maiz,236.9,kilos,produccion baja
+2026-05-10,Santa Rosa,yuca,185.9,kilos,lluvia leve
+2026-05-11,El Progreso,leche,30.44,litros,produccion baja
+2026-05-12,Santa Rosa,yuca,194.23,kilos,produccion alta
+2026-05-13,Santa Rosa,huevos,157,unidades,produccion alta
+2026-05-14,La Esperanza,leche,37.82,litros,produccion alta
+2026-05-15,El Progreso,yuca,37.27,kilos,revisar registro
+2026-05-16,Los Guaduales,yuca,168.42,kilos,produccion alta
+2026-05-17,Los Guaduales,leche,21.1,litros,revisar registro
+2026-05-18,El Progreso,yuca,38.43,kilos,produccion baja
+2026-05-19,La Esperanza,maiz,130.59,kilos,normal
+2026-05-20,Santa Rosa,yuca,156.04,kilos,normal
+2026-05-21,Santa Rosa,yuca,156.71,kilos,produccion alta
+2026-05-22,Los Guaduales,yuca,135.34,kilos,lluvia leve
+2026-05-23,Los Guaduales,huevos,64,unidades,revisar registro
+2026-05-24,La Primavera,yuca,107.15,kilos,normal
+2026-05-25,Santa Rosa,yuca,69.93,kilos,revisar registro
+2026-05-26,La Primavera,yuca,118.35,kilos,produccion baja
+2026-05-27,El Progreso,huevos,63,unidades,sin novedad
+2026-05-28,La Esperanza,yuca,127.94,kilos,sin novedad
+2026-05-29,La Primavera,yuca,47.74,kilos,lluvia leve
+2026-05-30,Santa Rosa,maiz,234.54,kilos,lluvia leve
+2026-05-01,La Esperanza,leche,16.32,litros,produccion baja
+2026-05-02,La Primavera,leche,23.48,litros,sin novedad
+2026-05-03,La Primavera,maiz,213.81,kilos,produccion baja
+2026-05-04,Los Guaduales,huevos,82,unidades,lluvia leve
+2026-05-05,La Esperanza,leche,34.47,litros,lluvia leve
+2026-05-06,El Progreso,huevos,32,unidades,revisar registro
+2026-05-07,El Progreso,leche,23.52,litros,produccion baja
+2026-05-08,La Primavera,yuca,210.51,kilos,produccion baja
+2026-05-09,La Primavera,huevos,160,unidades,produccion baja
+2026-05-10,El Progreso,huevos,135,unidades,produccion alta
+2026-05-11,El Progreso,yuca,175.5,kilos,revisar registro
+2026-05-12,Los Guaduales,maiz,109.53,kilos,normal
+2026-05-13,Santa Rosa,maiz,108.85,kilos,produccion alta
+2026-05-14,La Primavera,leche,12.7,litros,lluvia leve
+2026-05-15,Los Guaduales,maiz,211.01,kilos,normal
+2026-05-16,Los Guaduales,huevos,104,unidades,revisar registro
+2026-05-17,Los Guaduales,huevos,35,unidades,lluvia leve
+2026-05-18,Los Guaduales,huevos,169,unidades,sin novedad
+2026-05-19,La Esperanza,huevos,142,unidades,normal
+2026-05-20,Santa Rosa,yuca,173.16,kilos,produccion baja
+2026-05-21,La Primavera,maiz,159.73,kilos,produccion alta
+2026-05-22,Los Guaduales,huevos,27,unidades,produccion baja
+2026-05-23,Santa Rosa,huevos,62,unidades,produccion baja
+2026-05-24,El Progreso,leche,38.84,litros,revisar registro
+2026-05-25,La Primavera,leche,10.85,litros,produccion baja
+2026-05-26,El Progreso,huevos,66,unidades,normal
+2026-05-27,Santa Rosa,huevos,103,unidades,lluvia leve
+2026-05-28,Los Guaduales,yuca,94.13,kilos,produccion baja
+2026-05-29,Santa Rosa,huevos,84,unidades,normal
+2026-05-30,Los Guaduales,leche,33.47,litros,normal
+2026-05-01,Santa Rosa,maiz,197.78,kilos,sin novedad
+2026-05-02,La Esperanza,leche,40.29,litros,lluvia leve
+2026-05-03,La Esperanza,maiz,101.06,kilos,produccion baja
+2026-05-04,La Esperanza,maiz,154.28,kilos,produccion alta
+2026-05-05,Santa Rosa,maiz,187.38,kilos,sin novedad
+2026-05-06,La Esperanza,maiz,271.71,kilos,normal
+2026-05-07,La Primavera,leche,39.58,litros,revisar registro
+2026-05-08,Los Guaduales,huevos,70,unidades,normal
+2026-05-09,La Primavera,maiz,68.95,kilos,produccion alta
+2026-05-10,La Primavera,leche,35.07,litros,revisar registro
+2026-05-11,La Esperanza,yuca,131.22,kilos,sin novedad
+2026-05-12,Santa Rosa,leche,25.2,litros,produccion alta
+2026-05-13,La Esperanza,huevos,145,unidades,normal
+2026-05-14,Los Guaduales,yuca,150.76,kilos,produccion baja
+2026-05-15,El Progreso,huevos,65,unidades,sin novedad
+2026-05-16,La Primavera,yuca,147.02,kilos,revisar registro
+2026-05-17,Los Guaduales,huevos,131,unidades,sin novedad
+2026-05-18,La Primavera,yuca,91.24,kilos,lluvia leve
+2026-05-19,La Esperanza,yuca,197.51,kilos,lluvia leve
+2026-05-20,Los Guaduales,huevos,106,unidades,normal
+2026-05-21,Los Guaduales,yuca,64.55,kilos,lluvia leve
+2026-05-22,Santa Rosa,yuca,94.66,kilos,revisar registro
+2026-05-23,Santa Rosa,leche,25.57,litros,lluvia leve
+2026-05-24,La Esperanza,maiz,214.22,kilos,produccion baja
+2026-05-25,La Primavera,maiz,207.29,kilos,sin novedad
+2026-05-26,Los Guaduales,huevos,24,unidades,normal
+2026-05-27,Santa Rosa,maiz,140.03,kilos,lluvia leve
+2026-05-28,Santa Rosa,yuca,119.92,kilos,revisar registro
+2026-05-29,Santa Rosa,huevos,160,unidades,produccion alta
+2026-05-30,Santa Rosa,huevos,89,unidades,produccion alta
